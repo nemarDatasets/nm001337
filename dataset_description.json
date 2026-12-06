@@ -1,0 +1,33 @@
+{
+  "Name": "Theta and alpha power across fast and slow timescales in cognitive control",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Huycke, Pieter",
+    "Verbeke, Pieter",
+    "Boehler, Carsten Nico",
+    "Verguts, Tom"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.4659714",
+      "URL": "https://zenodo.org/records/4659714"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1111/ejn.15320",
+    "https://zenodo.org/records/4659714",
+    "https://doi.org/10.1101/2020.08.21.259341",
+    "https://doi.org/10.1111/ejn.15320/v1/decision1",
+    "https://doi.org/10.1111/ejn.15320/v2/decision1",
+    "https://doi.org/10.1111/ejn.15320/v2/response1",
+    "https://doi.org/10.37473/fic/10.1111/ejn.15320",
+    "https://doi.org/10.5281/zenodo.4659713"
+  ],
+  "EthicsApprovals": [
+    "The experimental procedure was approved by the Ghent University Ethical committee (Faculty of Psychology and Educational Sciences)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
