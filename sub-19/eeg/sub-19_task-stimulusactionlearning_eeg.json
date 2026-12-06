@@ -1,0 +1,19 @@
+{
+  "TaskName": "Stimulus-action association learning",
+  "Manufacturer": "Biosemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1024.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3905.9990234375,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 72,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "30 subjects learned to respond with one of two key presses ('j' right, 'f' left) to one of four stimuli per block; stimuli repeated within blocks (each 8 times) and one stimulus set repeated across blocks (8 of 16 blocks); 512 experiment trials, no exercise-phase data (Zenodo record description)."
+}
