@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Theta and alpha power across fast and slow timescales in cognitive control",
+  "description": "Raw 64-channel BioSemi EEG recordings from 30 participants performing a stimulus-action association learning task. Stimuli repeated both within blocks and across blocks, allowing the study of theta and alpha power across fast and slow timescales of cognitive control during extensive training. The BIDS conversion keeps the signals identical to the original Zenodo release.",
+  "methods_description": "EEG was recorded with a BioSemi 64-channel system at 1024 Hz using the 10-20 electrode placement and a posterior CMS-DRL electrode pair. Six external electrodes measured eye activity and mastoid signals. Participants learned to map four stimuli per block onto left ('f') or right ('j') key presses. Each stimulus was repeated 8 times within a block, and one stimulus set was repeated across 8 of 16 blocks.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Huycke, Pieter": {
       "orcid": "0000-0002-8156-4419",
@@ -35,6 +40,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "cognitive control"
+    },
+    {
+      "term": "theta oscillations"
+    },
+    {
+      "term": "alpha oscillations"
+    },
+    {
+      "term": "stimulus-action learning"
+    },
+    {
+      "term": "training"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4659714",
@@ -87,14 +112,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Theta and alpha power across fast and slow timescales in cognitive control",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "24.86 GB (32 files)"
   ],
@@ -105,30 +127,6 @@
     ".md",
     ".tsv",
     ".yml"
-  ],
-  "description": "Raw 64-channel BioSemi EEG recordings from 30 participants performing a stimulus-action association learning task, collected to study theta and alpha power across fast (within-block) and slow (across-block) timescales in cognitive control. Four stimuli were mapped to left or right key presses and repeated within blocks and across blocks, allowing the neural signatures of extensive training to be examined. The deposit is a BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with a BioSemi 64-channel system at 1024 Hz using the 10-20 electrode placement and a posterior CMS-DRL electrode combination. Six external electrodes recorded eye activity (mastoids, lateral canthi, above and below the left eye). Participants learned stimulus-response mappings across 512 trials in 16 blocks, with each stimulus repeated 8 times within a block and 8 of the 16 blocks sharing the same four stimuli.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "cognitive control"
-    },
-    {
-      "term": "theta oscillations"
-    },
-    {
-      "term": "alpha oscillations"
-    },
-    {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
-    },
-    {
-      "term": "stimulus-action association"
-    }
   ],
   "source_hash": "146a103be32d07758e63528974f28f2e87efe1f574c160bb5e0faedf2b7036d8"
 }
