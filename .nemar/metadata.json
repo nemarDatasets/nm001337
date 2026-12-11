@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Theta and alpha power across fast and slow timescales in cognitive control",
-  "description": "Raw 64-channel BioSemi EEG recorded from 30 participants performing a stimulus-action association learning task, designed to study theta and alpha power across fast (within-block) and slow (across-block) timescales in cognitive control. Stimuli repeated within blocks and across blocks, allowing the neural signatures of extensive training to be examined. The dataset is a BIDS packaging of an upstream Zenodo release.",
-  "methods_description": "EEG was recorded with a BioSemi 64-channel system (10-20 placement, posterior CMS-DRL) at 1024 Hz, with six external electrodes measuring eye activity and mastoids. Participants learned to map four stimuli per block to left ('f') or right ('j') key presses; each stimulus repeated 8 times per block, and one stimulus set repeated across 8 of 16 blocks (512 experimental trials).",
+  "description": "Raw 64-channel BioSemi EEG recorded from 30 participants performing a stimulus-action association learning task, designed to investigate theta and alpha power across fast (within-block) and slow (across-block) timescales in cognitive control. Stimuli repeated within blocks and across blocks, allowing the neural signatures of extensive training to be examined. The dataset is a BIDS packaging of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a BioSemi 64-channel system (10-20 placement, CMS-DRL) at 1024 Hz, plus six external electrodes for eye activity and mastoids. Participants learned to map four stimuli per block to left ('f') or right ('j') key presses; each stimulus repeated 8 times within a block, and one stimulus set repeated across 8 of 16 blocks (512 experimental trials).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -130,5 +130,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0b3591a6f829569d1bbdc3e30aec7284d56f2c7fd8b7b1eb18476cd1cc381e36"
+  "source_hash": "432c09dc5072ef08772246dc7ea2e6ba21e2bceda9913f1e8089d808724a4b6a"
 }
