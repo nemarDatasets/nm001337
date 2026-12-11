@@ -12,7 +12,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.4659714",
-      "URL": "https://zenodo.org/records/4659714"
+      "URL": "https://zenodo.org/records/4659714",
+      "Version": "1.0.0"
     }
   ],
   "ReferencesAndLinks": [
@@ -28,6 +29,6 @@
   "EthicsApprovals": [
     "The experimental procedure was approved by the Ghent University Ethical committee (Faculty of Psychology and Educational Sciences)."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
